@@ -245,7 +245,7 @@ aside::-webkit-scrollbar{display:none}
       <div class="slides" id="slides">
         <a class="slide" href="https://ai-kenkyubu.github.io/horses.html">
           <img src="https://ai-kenkyubu.github.io/eyecatch-keiba.webp" alt="競馬 重賞特集">
-          <div class="cap"><div class="k">予想検証ラボ ｜ 競馬 重賞</div><div class="t">本日、ジャパンカップ</div><div class="d">11/29（日）東京 15:40発走。京都・京阪杯（16:15）も同日開催。AI予想と注目馬データを公開中、結果は今夜検証します。</div></div>
+          <div class="cap"><div class="k">予想検証ラボ ｜ 競馬 重賞</div><div class="t">重賞＋各場メインを検証</div><div class="d">JRAの平地重賞と各場のメインレース（11R）をAIが予想し、全頭データと一緒に公開。結果はその夜に検証します。</div></div>
         </a>
         <a class="slide" href="/portal/">
           <img src="assets/banner.webp" alt="AI研究部ポータル">
@@ -271,13 +271,6 @@ aside::-webkit-scrollbar{display:none}
     <!-- special features -->
     <!--SPECIAL_START-->
     <div class="sec-head reveal"><span class="no">SPECIAL</span><h2>特集</h2></div>
-    <a class="special-card reveal" href="https://ai-kenkyubu.github.io/horses.html">
-      <span class="stag">TODAY'S GRADED RACE</span>
-      <h3>ジャパンカップ 本日開催</h3>
-      <div class="meta">2026年11月29日（日）・東京競馬場 15:40発走 ／ 京阪杯（京都）16:15発走</div>
-      <p>AI研究部の競馬 重賞検証。AI予想と注目馬・騎手データは競馬トップで公開中。レース結果は今夜、答え合わせして公開します。</p>
-      <div class="go">競馬トップへ →</div>
-    </a>
     <a class="special-card reveal" href="https://ai-kenkyubu.github.io/gp2026.html">
       <span class="stag">SPECIAL FEATURE</span>
       <h3>KEIRINグランプリ2026 特集</h3>
@@ -289,6 +282,20 @@ aside::-webkit-scrollbar{display:none}
     (function(){
       var days = Math.ceil((new Date('2026-12-30T00:00:00+09:00') - new Date()) / 86400000);
       var el = document.getElementById('gpDaysPortal');
+      if(el && days > 0) el.textContent = days;
+    })();
+    </script>
+    <a class="special-card reveal" href="https://ai-kenkyubu.github.io/boat-gp2026.html" style="margin-top:14px">
+      <span class="stag">SPECIAL FEATURE</span>
+      <h3>ボートレースグランプリ2026 特集</h3>
+      <div class="meta">2026年12月15日（火）〜20日（日）・ボートレース大村（ナイター） ／ 開催まで あと <span class="days" id="boatGpDaysPortal">15</span> 日</div>
+      <p>SG第41回グランプリ（賞金王決定戦）。出場確定18選手と会場データ、AI研究部の検証予告を掲載。優勝戦後は結果も特集ページに反映します。</p>
+      <div class="go">特集ページを見る →</div>
+    </a>
+    <script>
+    (function(){
+      var days = Math.ceil((new Date('2026-12-15T00:00:00+09:00') - new Date()) / 86400000);
+      var el = document.getElementById('boatGpDaysPortal');
       if(el && days > 0) el.textContent = days;
     })();
     </script>
