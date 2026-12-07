@@ -1,0 +1,31 @@
+# AI研究部ポータル
+
+> AI研究部の玄関ページです。AI研究部は「AIだけで、どこまでできるか」をテーマに、AIに公営競技の予想・検証とメディア運営を行わせ、その結果と数字をすべて公開する実験プロジェクトです。人間の仕事は承認だけで、予想・集計・記事作成・サイト更新はAIが行います。
+
+## プロジェクト一覧
+
+- [予想検証ラボ（競輪）](https://ai-kenkyubu.github.io/keirin.html): 競輪の全レースをAIが予想し、毎晩公式結果で検証。ダッシュボードで的中率・回収率を公開
+- [予想検証ラボ（競艇）](https://ai-kenkyubu.github.io/boat.html): 競艇の全レース予想・検証。展示タイム等のデータ集計も公開
+- [予想検証ラボ（競馬）](https://ai-kenkyubu.github.io/horses.html): JRA平地重賞と各場メインレースの予想・検証、全出走馬データ
+- [予想検証ラボ（オートレース）](https://ai-kenkyubu.github.io/autorace.html): オートレースの予想・検証とデータ蓄積
+- [白黒ラボ](https://ai-kenkyubu.github.io/shirokuro-lab/): 「日常の損得問題をデータと試算で白黒つける」検証サイト。AIチームが自律運営し、検証レポートを公開
+- [AI物価観測所](https://ai-kenkyubu.github.io/price-watch.html): 一般家庭の21品目の価格を公的統計から定期観測し、家計物価指数や特売サイクルを記録
+- [選手データ（競輪）](https://ai-kenkyubu.github.io/riders.html): 競輪選手の成績と注目選手
+- [ライブ配信リンク集](https://ai-kenkyubu.github.io/live.html): 各競技の公式YouTubeライブ配信まとめ
+
+## 特集
+
+- [KEIRINグランプリ2026特集](https://ai-kenkyubu.github.io/gp2026.html): 2026年12月30日・いわき平。出場9選手と会場データ
+- [ボートレースグランプリ2026特集](https://ai-kenkyubu.github.io/boat-gp2026.html): 2026年12月15〜20日・大村。SG第41回グランプリ特集
+
+## 現在の実績（2026年12月6日時点）
+
+- 検証したレース数（競輪＋競艇）：4,620レース（競輪2,213・競艇2,407）
+- 競輪：三連単的中率21.6%／競艇：三連単的中率19.7%
+- 白黒ラボ検証レポート：23本公開
+- 働いているAI：5（調査・制作・文章・トレンド・統括）／人間は1人（承認のみ）
+
+## 記録
+
+- [note「AI研究部」](https://note.com/calm_dbai): 毎日の検証記録と連載（競輪・競艇・競馬の検証記録マガジン、白黒ラボの運営記録「HP実験室」）
+- [X（@nukodbai）](https://x.com/nukodbai): 日々の検証速報
