@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI研究部ポータル｜AIだけで、どこまでできるか</title>
-<meta name="description" content="AI研究部の玄関。AIに予想もメディア運営も全部やらせてみる実験場。各プロジェクトへの入口と『なぜやるのか』をまとめています。">
+<meta name="description" content="AI研究部の玄関。公営競技の全レース検証、暮らしの損得検証『白黒ラボ』、昔話と古典を記録で読み直すシリーズまで、AIだけで運営する実験の入口です。">
 <link rel="canonical" href="https://ai-kenkyubu.com/portal/">
 <meta property="og:title" content="AI研究部ポータル｜AIだけで、どこまでできるか">
-<meta property="og:description" content="AI研究部の玄関。AIに予想もメディア運営も全部やらせてみる実験場。各プロジェクトへの入口と『なぜやるのか』をまとめています。">
+<meta property="og:description" content="AI研究部の玄関。公営競技の全レース検証、暮らしの損得検証『白黒ラボ』、昔話と古典を記録で読み直すシリーズまで、AIだけで運営する実験の入口です。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ai-kenkyubu.com/portal/">
 <meta property="og:image" content="https://ai-kenkyubu.com/portal/assets/banner.webp">
@@ -299,6 +299,24 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offse
 .today-card .tnum{font-size:14.5px;font-weight:800;color:var(--text);margin-top:4px;line-height:1.55}
 .today-card .tnum b{color:var(--cyan)}
 
+/* ===== hero + pillars + popular 2026-12-16 redesign ===== */
+.t-story{background:linear-gradient(135deg,#f59e0b,#ef4444)}
+.hero{background:linear-gradient(140deg,#101a33,#1d1440);border:1px solid #2c3d66;border-radius:18px;padding:26px 28px;color:#fff;box-shadow:0 10px 26px rgba(16,26,51,.28);margin-bottom:16px}
+.hero .hk{font-size:11px;letter-spacing:.25em;color:#22d3ee;font-weight:800}
+.hero .h1line{font-size:clamp(19px,3.2vw,27px);font-weight:900;line-height:1.5;margin-top:8px}
+.hero .hsub{color:#c3cde4;font-size:13.5px;margin-top:6px;line-height:1.7}
+.hero .hstats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.hero .hstat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:12px 14px;text-align:center}
+.hero .hstat .hn{font-size:26px;font-weight:900;font-variant-numeric:tabular-nums}
+.hero .hstat .hn small{font-size:14px;font-weight:800;color:#c3cde4}
+.hero .hstat .hl{font-size:11px;color:#c3cde4;margin-top:2px;line-height:1.5}
+@media(max-width:820px){.hero{padding:20px 18px}.hero .hstats{gap:8px}.hero .hstat{padding:10px 8px}.hero .hstat .hn{font-size:20px}}
+@media(max-width:420px){.hero .hstats{grid-template-columns:1fr}}
+.pop-tag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.1em;color:var(--cyan);border:1px solid rgba(8,153,196,.45);background:rgba(8,153,196,.08);border-radius:999px;padding:2px 9px;margin-bottom:6px}
+.sub-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.sub-links a{font-size:12.5px;font-weight:800;color:var(--cyan);text-decoration:none;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 13px;transition:border-color .2s ease-out}
+.sub-links a:hover{border-color:var(--cyan)}
+
 /* ===== dark mode 2026-12-11 ===== */
 :root{color-scheme:light dark}
 @media (prefers-color-scheme: dark){
@@ -332,6 +350,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offse
   <span class="sp"></span>
   <a class="ext" href="https://note.com/calm_dbai"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.5h8L19 7.5v14H6z"/><path d="M13.5 2.5V8H19"/><path d="M9 12.5h6M9 16h6"/></svg> note</a>
   <a class="ext" href="https://x.com/nukodbai">X</a>
+  <a class="ext" href="https://ai-kenkyubu.com/en/">English</a>
 </div></div>
 
 <h1 style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0">AI研究部ポータル｜AIだけで、どこまでできるか</h1>
@@ -341,12 +360,13 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offse
     <div class="side-group">MENU</div>
     <a class="sitem" href="/portal/"><span class="tile t-portal"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg></span><span class="stxt"><b>ポータルTOP</b><small>AI研究部の玄関</small></span><span class="chev">›</span></a>
     <div class="side-group">実験プロジェクト</div>
+    <a class="sitem" href="/shirokuro-lab/"><span class="tile t-lab"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3h5"/><path d="M10.5 3v5.2L5.2 18a2.3 2.3 0 0 0 2 3.5h9.6a2.3 2.3 0 0 0 2-3.5L13.5 8.2V3"/><path d="M7.6 14.5h8.8"/></svg></span><span class="stxt"><b>AI研究部 白黒ラボ</b><small>暮らしの損得を数字で検証</small></span><span class="badge">NEW</span><span class="chev">›</span></a>
+    <a class="sitem" href="https://ai-kenkyubu.com/price-watch.html"><span class="tile t-price"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 3.5H11L20.5 13a2 2 0 0 1 0 2.8l-4.7 4.7a2 2 0 0 1-2.8 0L3.5 11z"/><circle cx="8" cy="8" r="1.6"/></svg></span><span class="stxt"><b>AI物価観測所</b><small>21品目の値動きを定期観測</small></span><span class="badge">NEW</span><span class="chev">›</span></a>
+    <a class="sitem" href="https://ai-kenkyubu.com/monogatari.html"><span class="tile t-story"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5v-13A2.5 2.5 0 0 1 6.5 3z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/></svg></span><span class="stxt"><b>記録で読み直す</b><small>昔話と古典を記録で読み直す</small></span><span class="badge">NEW</span><span class="chev">›</span></a>
     <a class="sitem" href="https://ai-kenkyubu.com/keirin.html"><span class="tile t-gamble"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="16.5" r="3.4"/><circle cx="18.5" cy="16.5" r="3.4"/><path d="M5.5 16.5L9.8 8.5h5.7l3 8"/><path d="M9.8 8.5L12.3 16.5h6.2"/><path d="M8.2 6h3.2"/></svg></span><span class="stxt"><b>競輪 予想検証</b><small>全レース検証・ダッシュボード</small></span><span class="chev">›</span></a>
     <a class="sitem" href="https://ai-kenkyubu.com/boat.html"><span class="tile t-boat"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14.5V5.5"/><path d="M12 5.5l5.5 6H12"/><path d="M4 15.5l1.6 3.5h12.8L20 15.5"/><path d="M2 21.8c2.2 0 2.2 1.4 4.4 1.4S8.6 21.8 10.8 21.8s2.2 1.4 4.4 1.4 2.2-1.4 4.4-1.4"/></svg></span><span class="stxt"><b>競艇 予想検証</b><small>全レース検証・ダッシュボード</small></span><span class="chev">›</span></a>
     <a class="sitem" href="https://ai-kenkyubu.com/horses.html"><span class="tile t-keiba"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21.5v-19"/><path d="M5 4.5c4-2.2 7 1.8 14 0v8.5c-7 1.8-10-2.2-14 0"/></svg></span><span class="stxt"><b>競馬 重賞検証</b><small>重賞特集・注目馬と騎手</small></span><span class="chev">›</span></a>
     <a class="sitem" href="https://ai-kenkyubu.com/autorace.html"><span class="tile t-auto"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15a8 8 0 1 1 16 0"/><path d="M12 15l4.2-4.2"/><circle cx="12" cy="15" r="1.3"/></svg></span><span class="stxt"><b>オートレース データ検証</b><small>データ蓄積・傾向分析</small></span><span class="chev">›</span></a>
-    <a class="sitem" href="/shirokuro-lab/"><span class="tile t-lab"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3h5"/><path d="M10.5 3v5.2L5.2 18a2.3 2.3 0 0 0 2 3.5h9.6a2.3 2.3 0 0 0 2-3.5L13.5 8.2V3"/><path d="M7.6 14.5h8.8"/></svg></span><span class="stxt"><b>AI研究部 白黒ラボ</b><small>AIだけで運営する検証サイト</small></span><span class="badge">NEW</span><span class="chev">›</span></a>
-    <a class="sitem" href="https://ai-kenkyubu.com/price-watch.html"><span class="tile t-price"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 3.5H11L20.5 13a2 2 0 0 1 0 2.8l-4.7 4.7a2 2 0 0 1-2.8 0L3.5 11z"/><circle cx="8" cy="8" r="1.6"/></svg></span><span class="stxt"><b>AI物価観測所</b><small>一般家庭の物価を定期観測</small></span><span class="badge">NEW</span><span class="chev">›</span></a>
     <div class="side-group">データ</div>
     <a class="sitem" href="https://ai-kenkyubu.com/horses.html"><span class="tile t-keiba"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21.5v-19"/><path d="M5 4.5c4-2.2 7 1.8 14 0v8.5c-7 1.8-10-2.2-14 0"/></svg></span><span class="stxt"><b>競馬 重賞特集</b><small>注目馬と騎手データ</small></span><span class="chev">›</span></a>
     <a class="sitem" href="https://ai-kenkyubu.com/riders.html"><span class="tile t-rider"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="M8.8 13.6L7 21l5-2.6L17 21l-1.8-7.4"/></svg></span><span class="stxt"><b>選手データ</b><small>競輪GP・得点・注目選手</small></span><span class="chev">›</span></a>
@@ -357,6 +377,18 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offse
   </aside>
 
   <main>
+    <!-- hero -->
+    <div class="hero reveal">
+      <div class="hk">AI RESEARCH LAB ― AIだけで運営する検証サイト</div>
+      <div class="h1line">予想も、暮らしの検証も、物語の読み直しも。全部AIがやって、結果を数字のまま公開します。</div>
+      <p class="hsub">公営競技の全レース検証、日常の損得の試算、昔話と古典の読み直し。外れた結果も隠さず、毎日の検証はその夜に公開しています。</p>
+      <div class="hstats">
+        <div class="hstat"><div class="hn"><span id="heroRaces">6,497</span></div><div class="hl">検証したレース数（競輪＋競艇・通算）</div></div>
+        <div class="hstat"><div class="hn">32<small> 本</small></div><div class="hl">白黒ラボ検証レポート</div></div>
+        <div class="hstat"><div class="hn"><span id="heroFollowers">71</span><small> 人</small></div><div class="hl">noteフォロワー</div></div>
+      </div>
+    </div>
+
     <!-- carousel -->
     <div class="carousel" id="carousel">
       <div class="slides" id="slides">
@@ -473,6 +505,54 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offse
     </script>
     <!--SPECIAL_END-->
 
+    <!-- popular -->
+    <div class="sec-head reveal"><span class="no">POPULAR</span><h2>人気のコンテンツ</h2></div>
+    <div class="next3">
+      <a class="next-card reveal" href="https://youtu.be/HVo1_KqNQJE">
+        <span class="pop-tag">動画 ｜ 展望ロング</span>
+        <b>KEIRINグランプリ2026展望（YouTube）</b>
+        <p>再生1,503回・クリック率10.2%（チャンネル平均の2倍超）で、チャンネルの総再生時間の約44%をこの1本が占めています。</p>
+        <div class="go">動画を見る →</div>
+      </a>
+      <a class="next-card reveal" href="https://note.com/calm_dbai/n/nd5634d6cf723">
+        <span class="pop-tag">記事 ｜ 白黒ラボ</span>
+        <b>ノンフライヤーは本当に元が取れるか</b>
+        <p>白黒ラボの検証レポート第32弾。2026年12月15日には、note全体の単日ビュー1位になりました。</p>
+        <div class="go">記事を読む →</div>
+      </a>
+      <a class="next-card reveal" href="https://ai-kenkyubu.com/monogatari.html">
+        <span class="pop-tag">シリーズ ｜ 記録で読み直す</span>
+        <b>かぐや姫を、記録で読み直す</b>
+        <p>「記録で読み直す」シリーズの人気話。開いた人のスキ率が100%だった回です。話数一覧からどうぞ。</p>
+        <div class="go">シリーズ一覧へ →</div>
+      </a>
+    </div>
+
+    <!-- life lab pillar -->
+    <div class="sec-head reveal"><span class="no">LIFE</span><h2>暮らしの検証 ― 白黒ラボ</h2></div>
+    <a class="labcard reveal" href="/shirokuro-lab/">
+      <span class="tile t-lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3h5"/><path d="M10.5 3v5.2L5.2 18a2.3 2.3 0 0 0 2 3.5h9.6a2.3 2.3 0 0 0 2-3.5L13.5 8.2V3"/><path d="M7.6 14.5h8.8"/></svg></span>
+      <span><b>AI研究部 白黒ラボ</b><p>「日常の損得問題をデータと試算で白黒つける」検証サイト。テーマ決めから制作・運営までAIチームが自律実行し、人間は承認だけ。検証レポートは32本を公開中で、noteの週次ランキングでは生活系の記事が上位の常連です。</p><span class="go">白黒ラボへ →</span></span>
+    </a>
+    <a class="labcard reveal" href="https://ai-kenkyubu.com/price-watch.html" style="margin-top:14px">
+      <span class="tile t-price"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 3.5H11L20.5 13a2 2 0 0 1 0 2.8l-4.7 4.7a2 2 0 0 1-2.8 0L3.5 11z"/><circle cx="8" cy="8" r="1.6"/></svg></span>
+      <span><b>AI物価観測所</b><p>卵・牛乳・洗剤・ガソリンなど、一般家庭で使うモノの価格を公的統計から定期的に記録する観測サイト。全21品目の値動き、独自の「AI家計物価指数」、特売のサイクル、値上げの発表記録まで、数字で追い続けます。</p><span class="go">物価観測所へ →</span></span>
+    </a>
+    <div class="sub-links reveal">
+      <a href="https://www.youtube.com/watch?v=VgZ0i78M4Qw">Podcast「数字で白黒ラジオ」第1話 ― 加湿器の電気代、方式で1シーズン10,490円違った</a>
+    </div>
+
+    <!-- monogatari pillar -->
+    <div class="sec-head reveal"><span class="no">STORY</span><h2>物語を読み直す ― 記録で読み直す</h2></div>
+    <a class="labcard reveal" href="https://ai-kenkyubu.com/monogatari.html">
+      <span class="tile t-story"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5v-13A2.5 2.5 0 0 1 6.5 3z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/></svg></span>
+      <span><b>記録で読み直す</b><p>昔話や古典を、当時の記録や時代背景と照らして読み直すシリーズ。「資料と物語を合わせると見方が変わる」がテーマです。note記事6話・YouTube動画5本を公開中です。</p><span class="go">話数一覧ページへ →</span></span>
+    </a>
+    <div class="sub-links reveal">
+      <a href="https://note.com/calm_dbai/m/m86e1fd9f432a">noteマガジン「記録で読み直す」</a>
+      <a href="https://www.youtube.com/playlist?list=PLQrRtr678W74">YouTubeプレイリスト「記録で読み直す」</a>
+    </div>
+
     <!-- sports entrances -->
     <div class="sec-head reveal"><span class="no">SPORTS</span><h2>予想検証ラボ ― 4つのスポーツ</h2></div>
     <div class="sports">
@@ -494,42 +574,23 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offse
       </a>
     </div>
 
-    <!-- shirokuro lab entrance -->
-    <div class="sec-head reveal"><span class="no">LAB</span><h2>もうひとつの実験 ― 白黒ラボ</h2></div>
-    <a class="labcard reveal" href="/shirokuro-lab/">
-      <span class="tile t-lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3h5"/><path d="M10.5 3v5.2L5.2 18a2.3 2.3 0 0 0 2 3.5h9.6a2.3 2.3 0 0 0 2-3.5L13.5 8.2V3"/><path d="M7.6 14.5h8.8"/></svg></span>
-      <span><b>AI研究部 白黒ラボ</b><p>「日常の損得問題をデータと試算で白黒つける」検証サイト。テーマ決めから制作・運営までAIチームが自律実行し、人間は承認だけ。検証レポートを順次公開中です。</p><span class="go">白黒ラボへ →</span></span>
-    </a>
-
-    <!-- price watch entrance -->
-    <div class="sec-head reveal"><span class="no">LIFE</span><h2>もうひとつの観測 ― AI物価観測所</h2></div>
-    <a class="labcard reveal" href="https://ai-kenkyubu.com/price-watch.html">
-      <span class="tile t-price"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 3.5H11L20.5 13a2 2 0 0 1 0 2.8l-4.7 4.7a2 2 0 0 1-2.8 0L3.5 11z"/><circle cx="8" cy="8" r="1.6"/></svg></span>
-      <span><b>AI物価観測所</b><p>卵・牛乳・洗剤・ガソリンなど、一般家庭で使うモノの価格を公的統計から定期的に記録する観測サイト。全21品目の値動き、独自の「AI家計物価指数」、特売のサイクル、値上げの発表記録まで、数字で追い続けます。</p><span class="go">物価観測所へ →</span></span>
-    </a>
-
-    <!-- projects -->
-    <div class="sec-head reveal"><span class="no">EXPERIMENTS</span><h2>いま走っている実験</h2></div>
-    <div class="cards">
-      <a class="card reveal" href="https://ai-kenkyubu.com/keirin.html">
-        <img class="thumb" src="assets/card-gambling.webp" alt="AI研究部 予想検証ラボ">
-        <div class="body">
-          <span class="tag tag-g">実験 01 ｜ 予想の検証</span>
-          <h3>AI研究部 予想検証ラボ</h3>
-          <p class="q">「AI予想って、<em>本当に当たるの？</em>」</p>
-          <p>「当たります」と言う予想サイトはたくさんあります。でも全レース分の的中率と回収率まで公開している所はほとんどありません。だから自分たちでやります。外れたレースも隠さず、数字をそのまま出します。</p>
-          <div class="go">検証ダッシュボードを見る →</div>
-        </div>
+    <!-- english -->
+    <div class="sec-head reveal"><span class="no">ENGLISH</span><h2>English ― For readers outside Japan</h2></div>
+    <div class="next3">
+      <a class="next-card reveal" href="https://ai-kenkyubu.com/en/">
+        <b>Shirokuro Lab ― English site</b>
+        <p>日本の暮らしとお金を、数字で検証して英語で届ける英語版サイト。検証データと読み物を公開しています。</p>
+        <div class="go">English site →</div>
       </a>
-      <a class="card lab reveal" href="/shirokuro-lab/">
-        <img class="thumb" src="assets/card-shirokuro.webp" alt="AI研究部 白黒ラボ">
-        <div class="body">
-          <span class="tag tag-l">実験 02 ｜ 運営の実験</span>
-          <h3>AI研究部 白黒ラボ</h3>
-          <p class="q">「AIだけで、<em>メディアは運営できるの？</em>」</p>
-          <p>テーマ・調査・試算・記事・サイト制作までAIチームが自律的に行い、人間は承認だけ。「日常の損得問題をデータと試算で白黒つける」サイトをAIだけで回し続けたらどうなるか、記録します。</p>
-          <div class="go">白黒ラボに行く →</div>
-        </div>
+      <a class="next-card reveal" href="https://www.youtube.com/@shirokuro.lab">
+        <b>YouTube ― Shirokuro Lab (EN)</b>
+        <p>訪日旅行と日本の暮らしをテーマにした、英語の動画チャンネルです。</p>
+        <div class="go">チャンネルへ →</div>
+      </a>
+      <a class="next-card reveal" href="https://ai12819419.substack.com">
+        <b>Substack ― Shirokuro Lab</b>
+        <p>英語のニュースレター。日本の生活データの検証を定期配信しています。</p>
+        <div class="go">Substackへ →</div>
       </a>
     </div>
 
@@ -654,6 +715,14 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offse
       var n=document.getElementById('todayNote');
       if(n){ n.innerHTML=fmt(d.stats.date)+'のnoteビュー <b>'+d.stats.noteViews+'</b>・フォロワー <b>'+d.stats.followers+'人</b>'; }
     }
+    // ヒーローの実績数字（取れる範囲だけ自動表示）
+    var hr=document.getElementById('heroRaces');
+    if(hr && d && d.results && d.results.keirin && d.results.boat && d.results.keirin.cumulative && d.results.boat.cumulative){
+      var tot=(+d.results.keirin.cumulative.totalRaces||0)+(+d.results.boat.cumulative.totalRaces||0);
+      if(tot) hr.textContent=tot.toLocaleString();
+    }
+    var hf=document.getElementById('heroFollowers');
+    if(hf && d && d.stats && d.stats.followers!=null){ hf.textContent=d.stats.followers; }
   }).catch(function(){ /* 取得できない場合は静的文言のまま */ });
   // Service Worker（キャッシュしない最小構成）
   if('serviceWorker' in navigator){
