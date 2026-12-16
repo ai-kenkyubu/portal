@@ -75,7 +75,7 @@
 
   /* ===== top bar ===== */
   .topbar{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-  .topbar-in{max-width:1200px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+  .topbar-in{max-width:1560px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
   .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
   .brand img{width:52px;height:52px;border-radius:14px;box-shadow:0 4px 14px rgba(249,115,22,.18)}
   .brand .bt{line-height:1.25}
@@ -88,12 +88,12 @@
 
   /* ===== quick chips ===== */
   .quickchips{background:var(--bg-soft);border-bottom:1px solid var(--line)}
-  .quickchips-in{max-width:1200px;margin:0 auto;padding:8px 20px;display:flex;flex-wrap:wrap;gap:8px}
+  .quickchips-in{max-width:1560px;margin:0 auto;padding:8px 20px;display:flex;flex-wrap:wrap;gap:8px}
   .quickchips a{font-size:12.5px;font-weight:700;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--body)}
   .quickchips a:hover{border-color:var(--accent);color:var(--accent-deep)}
 
   /* ===== layout ===== */
-  .layout{max-width:1200px;margin:0 auto;display:flex;gap:0;align-items:flex-start}
+  .layout{max-width:1560px;margin:0 auto;display:flex;gap:0;align-items:flex-start}
 
   /* ===== sidebar ===== */
   aside{width:262px;flex:none;background:var(--side);border-right:1px solid var(--line);min-height:calc(100vh - 73px);position:sticky;top:73px;padding:16px 12px 20px}
@@ -333,6 +333,23 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
 .next-card b{line-height:1.5;letter-spacing:.01em}
 /* item8/9: ad iframes (incl. ones injected after load) must fit the container */
 main iframe,body>iframe{max-width:100%!important}
+</style>
+
+<style>
+/* ===== wide layout: use the whole width (2026-12-16) ===== */
+@media(min-width:1150px){
+  main{padding:26px 32px 10px}
+  .hero{padding:34px 38px}
+  .hero-photos img{height:180px}
+  .hero-placards{max-width:1020px;margin-left:auto;margin-right:auto}
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .card .thumb{height:210px}
+  .sports{grid-template-columns:repeat(4,1fr)}
+  .mags{grid-template-columns:repeat(4,1fr)}
+  .labcard .pimg{width:230px}
+  .labcard .cardthumb{height:250px}
+  .next-card .cardthumb{height:170px}
+}
 </style>
 </head>
 <body>
